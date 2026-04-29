@@ -1,0 +1,10 @@
+pandas
+numpy<2.0.0
+scikit-learn
+scikit-surprise
+nltk
+matplotlib
+seaborn
+streamlit
+requests
+sentence-transformers
